@@ -1,0 +1,8 @@
+HospitalName,Beds,ICU,Ventilators,Ambulance
+Max Super Specialty Hospital,120,20,15,Yes
+Government Doon Hospital,200,30,25,Yes
+City Heart Care,80,10,8,Yes
+Dehradun Orthopedic Center,60,5,4,No
+Himalayan Neuro Institute,100,15,10,Yes
+Healing Touch Clinic,40,5,2,No
+Sanjeevani Clinic,25,2,1,No
