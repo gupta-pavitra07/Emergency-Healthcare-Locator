@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_EmergencyHealthcareLocator_FILE /Users/pavitragupta/coding/EmergencyHealthCareLocatorFinal copy 3/build/EmergencyHealthcareLocator.app/Contents/MacOS/EmergencyHealthcareLocator)
+set(__QT_DEPLOY_TARGET_EmergencyHealthcareLocator_TYPE EXECUTABLE)

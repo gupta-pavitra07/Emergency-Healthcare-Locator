@@ -1,0 +1,48 @@
+HospitalName,Beds,ICU,Ventilators,Ambulance
+Max Super Specialty Hospital,120,20,15,Yes
+Government Doon Hospital,200,30,25,Yes
+City Heart Care,80,10,8,Yes
+Dehradun Orthopedic Center,60,5,4,No
+Himalayan Neuro Institute,100,15,10,Yes
+Healing Touch Clinic,40,5,2,No
+Sanjeevani Clinic,25,2,1,No
+AIIMS Rishikesh,300,40,35,Yes
+Fortis Hospital,150,20,12,Yes
+Himalayan Hospital,220,25,18,Yes
+City Hospital,90,8,6,Yes
+Skin Care Clinic,35,2,0,No
+Heart Plus Clinic,70,8,6,Yes
+Dehradun Cardiac Center,50,5,4,No
+Healing Heart Hospital,65,7,5,Yes
+Dehradun Neuro Clinic,60,5,3,No
+Brain Care Center,80,10,7,Yes
+Healing Neuro Hospital,55,5,2,No
+City Neuro Center,70,8,4,Yes
+Fortis Bone Care,60,6,5,Yes
+Healing Bones Clinic,50,5,3,No
+City Ortho Center,55,6,4,Yes
+Bone & Joint Care,45,4,2,No
+City Health Clinic,100,10,8,Yes
+Dehradun Medical Center,120,12,10,Yes
+Sunrise Clinic,30,2,1,No
+City Health Center,90,8,5,Yes
+Dehradun Child Care,50,5,3,No
+City Kids Clinic,40,4,2,No
+Healing Kids Hospital,60,6,4,Yes
+Little Angels Clinic,35,3,1,No
+Dehradun Skin Clinic,30,2,0,No
+Healing Skin Hospital,40,3,1,No
+City Dermatology Center,45,4,1,Yes
+Skin & Care Clinic,35,2,0,No
+Fortis Skin Hospital,50,5,2,Yes
+City Women's Hospital,80,8,6,Yes
+Healing Women Clinic,60,6,4,No
+Fortis Women's Hospital,70,7,5,Yes
+Dehradun Women's Center,50,5,3,No
+Healing ENT Clinic,40,3,2,No
+Fortis ENT Hospital,60,6,4,Yes
+City ENT Center,50,5,3,Yes
+Dehradun ENT Clinic,45,4,2,No
+Healing ENT Hospital,55,5,3,Yes
+
+

@@ -1,0 +1,59 @@
+Name,Specialty,Hospital,Contact,Latitude,Longitude,Experience,Fees
+Dr. Meera Sharma,Cardiologist,Max Super Specialty Hospital,9876543210,30.3735,78.0744,12,600
+Dr. Raghav Singh,Cardiologist,City Heart Care,9876123450,30.3245,78.0402,18,900
+Dr. Ananya Joshi,Cardiologist,Heart Plus Clinic,9876112233,30.3290,78.0420,10,650
+Dr. Vikram Patel,Cardiologist,Dehradun Cardiac Center,9876543321,30.3265,78.0385,15,700
+Dr. Priya Malhotra,Cardiologist,Healing Heart Hospital,9876678901,30.3271,78.0410,11,750
+Dr. Arjun Kumar,Cardiologist,City Heart Care,9876233412,30.3258,78.0395,9,600
+
+Dr. Rajiv Kapoor,Neurologist,AIIMS Rishikesh,9876501234,30.0819,78.2676,15,800
+Dr. Ankita Dey,Neurologist,Himalayan Neuro Institute,9876234501,30.3171,78.0335,6,700
+Dr. Suresh Mehta,Neurologist,Dehradun Neuro Clinic,9876541122,30.3180,78.0340,12,750
+Dr. Priyanka Sharma,Neurologist,Brain Care Center,9876114455,30.3195,78.0365,8,800
+Dr. Rohit Verma,Neurologist,Healing Neuro Hospital,9876456789,30.3201,78.0372,14,850
+Dr. Anjali Gupta,Neurologist,City Neuro Center,9876321456,30.3210,78.0380,10,700
+
+Dr. Kunal Verma,Orthopedic,Dehradun Orthopedic Center,9425012345,30.3250,78.0410,10,700
+Dr. Amit Bansal,Orthopedic,Fortis Bone Care,9876548890,30.3240,78.0395,12,750
+Dr. Manish Singh,Orthopedic,Healing Bones Clinic,9876321122,30.3235,78.0400,15,800
+Dr. Rina Agarwal,Orthopedic,City Ortho Center,9876451234,30.3225,78.0415,10,650
+Dr. Sandeep Malhotra,Orthopedic,Dehradun Orthopedic Hospital,9876112233,30.3248,78.0420,13,700
+Dr. Kavita Rathi,Orthopedic,Bone & Joint Care,9876543321,30.3255,78.0430,11,720
+
+Dr. Arvind Mehta,General Physician,Healing Touch Clinic,9876598765,30.3258,78.0455,20,400
+Dr. Sunita Joshi,General Physician,City Health Clinic,9876123456,30.3260,78.0440,18,450
+Dr. Mohit Sharma,General Physician,Dehradun Medical Center,9876549988,30.3275,78.0455,15,420
+Dr. Rekha Verma,General Physician,Healing Touch Clinic,9876112345,30.3280,78.0460,12,400
+Dr. Praveen Gupta,General Physician,City Health Center,9876457788,30.3290,78.0470,17,430
+Dr. Nisha Kapoor,General Physician,Sunrise Clinic,9876332211,30.3300,78.0480,10,410
+
+Dr. Sneha Agarwal,Pediatrician,Fortis Hospital,7896541230,30.3164,78.0322,8,500
+Dr. Rajni Sharma,Pediatrician,Dehradun Child Care,9876547788,30.3170,78.0330,10,550
+Dr. Ankit Mehta,Pediatrician,City Kids Clinic,9876111122,30.3180,78.0345,12,600
+Dr. Priya Rathi,Pediatrician,Healing Kids Hospital,9876233344,30.3190,78.0355,9,520
+Dr. Rohan Verma,Pediatrician,Little Angels Clinic,9876455566,30.3200,78.0365,11,530
+Dr. Meena Gupta,Pediatrician,Fortis Hospital,9876321122,30.3210,78.0375,10,540
+
+Dr. Nisha Rathi,Dermatologist,Skin Care Clinic,9876549870,30.3150,78.0300,7,550
+Dr. Ritu Sharma,Dermatologist,Dehradun Skin Clinic,9876123455,30.3160,78.0310,8,600
+Dr. Pooja Verma,Dermatologist,Healing Skin Hospital,9876234567,30.3170,78.0320,10,580
+Dr. Anjali Agarwal,Dermatologist,City Dermatology Center,9876345678,30.3180,78.0330,6,570
+Dr. Manisha Kapoor,Dermatologist,Skin & Care Clinic,9876456789,30.3190,78.0340,12,600
+Dr. Reema Bansal,Dermatologist,Fortis Skin Hospital,9876567890,30.3200,78.0350,9,590
+
+Dr. Preeti Malhotra,Gynecologist,Government Doon Hospital,9876001234,30.3251,78.0412,11,750
+Dr. Anita Sharma,Gynecologist,City Women's Hospital,9876112233,30.3260,78.0420,12,700
+Dr. Shalini Verma,Gynecologist,Healing Women Clinic,9876223344,30.3270,78.0430,10,720
+Dr. Kavita Joshi,Gynecologist,Fortis Women's Hospital,9876334455,30.3280,78.0440,9,730
+Dr. Richa Bansal,Gynecologist,Dehradun Women's Center,9876445566,30.3290,78.0450,8,710
+Dr. Sneha Kapoor,Gynecologist,City Women's Hospital,9876556677,30.3300,78.0460,10,740
+
+Dr. Vishal Soni,ENT Specialist,City Hospital,7009123456,30.3221,78.0418,9,650
+Dr. Meera Verma,ENT Specialist,Healing ENT Clinic,9876111122,30.3230,78.0425,8,670
+Dr. Ankit Sharma,ENT Specialist,Fortis ENT Hospital,9876222233,30.3240,78.0435,10,680
+Dr. Ritu Kapoor,ENT Specialist,City ENT Center,9876333344,30.3250,78.0445,7,660
+Dr. Priya Mehta,ENT Specialist,Dehradun ENT Clinic,9876444455,30.3260,78.0455,11,690
+Dr. Rohit Bansal,ENT Specialist,Healing ENT Hospital,9876555566,30.3270,78.0465,9,675
+
+
+
